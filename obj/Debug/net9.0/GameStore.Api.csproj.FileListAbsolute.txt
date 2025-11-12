@@ -25,3 +25,10 @@ D:\2025\NET\GameStore\GameStore.Api\obj\Debug\net9.0\refint\GameStore.Api.dll
 D:\2025\NET\GameStore\GameStore.Api\obj\Debug\net9.0\GameStore.Api.pdb
 D:\2025\NET\GameStore\GameStore.Api\obj\Debug\net9.0\GameStore.Api.genruntimeconfig.cache
 D:\2025\NET\GameStore\GameStore.Api\obj\Debug\net9.0\ref\GameStore.Api.dll
+d:\2025\NET\GameStore\GameStore.Api\obj\Debug\net9.0\swae.build.ex.cache
+d:\2025\NET\GameStore\GameStore.Api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+d:\2025\NET\GameStore\GameStore.Api\bin\Debug\net9.0\MinimalApis.Extensions.dll
+d:\2025\NET\GameStore\GameStore.Api\bin\Debug\net9.0\MiniValidation.dll
+d:\2025\NET\GameStore\GameStore.Api\obj\Debug\net9.0\GameStore.Api.csproj.AssemblyReference.cache
+d:\2025\NET\GameStore\GameStore.Api\obj\Debug\net9.0\GameStore.Api.MvcApplicationPartsAssemblyInfo.cs
+d:\2025\NET\GameStore\GameStore.Api\obj\Debug\net9.0\GameStor.5118A84D.Up2Date
