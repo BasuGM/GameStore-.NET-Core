@@ -13,22 +13,22 @@ POST http://localhost:5007/games
 Content-Type: application/json
 
 {
-  # "name": "Minecraft",
-  "genre": "Kids and Family",
-  "price": 19.99,
-  "releaseDate": "2011-11-18"
+  "name": "Super Mario",
+  "genreId": 3,
+  "price": 49.99,
+  "releaseDate": "2012-12-19"
 }
 
 ###
-PUT http://localhost:5007/games/2
+PUT http://localhost:5007/games/5
 Content-Type: application/json
 
 {
-  "name": "Minecraft 4",
-  # "genre": "Kids and Family",
-  "price": 119.99,
-  "releaseDate": "2011-11-18"
+  "name": "Super Mario 2",
+  "genreId": 2,
+  "price": 39.99,
+  "releaseDate": "2012-12-19"
 }
 
 ###
-DELETE http://localhost:5007/games/3
+DELETE http://localhost:5007/games/5
